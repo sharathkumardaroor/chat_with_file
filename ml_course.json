@@ -1,0 +1,93 @@
+{
+  "machine_learning_course": {
+    "title": "Introduction to Machine Learning",
+    "duration": "12 weeks",
+    "difficulty": "Intermediate",
+    "prerequisites": [
+      "Python Programming",
+      "Statistics",
+      "Linear Algebra"
+    ],
+    "modules": [
+      {
+        "week": 1,
+        "topic": "Introduction to ML",
+        "concepts": [
+          "What is ML",
+          "Types of ML",
+          "Applications"
+        ],
+        "assignments": [
+          "Setup Environment",
+          "Basic Data Analysis"
+        ]
+      },
+      {
+        "week": 2,
+        "topic": "Data Preprocessing",
+        "concepts": [
+          "Data Cleaning",
+          "Feature Engineering",
+          "Normalization"
+        ],
+        "assignments": [
+          "Clean Dataset",
+          "Feature Selection"
+        ]
+      },
+      {
+        "week": 3,
+        "topic": "Supervised Learning",
+        "concepts": [
+          "Linear Regression",
+          "Classification",
+          "Model Evaluation"
+        ],
+        "assignments": [
+          "Build Regression Model",
+          "Classification Project"
+        ]
+      },
+      {
+        "week": 4,
+        "topic": "Unsupervised Learning",
+        "concepts": [
+          "Clustering",
+          "PCA",
+          "Association Rules"
+        ],
+        "assignments": [
+          "Customer Segmentation",
+          "Dimensionality Reduction"
+        ]
+      }
+    ],
+    "tools": {
+      "programming_languages": [
+        "Python",
+        "R"
+      ],
+      "libraries": [
+        "scikit-learn",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
+      "platforms": [
+        "Jupyter Notebook",
+        "Google Colab",
+        "Kaggle"
+      ]
+    },
+    "assessment": {
+      "assignments": "40%",
+      "midterm_exam": "25%",
+      "final_project": "35%"
+    },
+    "instructor": {
+      "name": "Dr. Sarah Johnson",
+      "email": "sarah.johnson@university.edu",
+      "office_hours": "Tuesdays and Thursdays 2-4 PM"
+    }
+  }
+}

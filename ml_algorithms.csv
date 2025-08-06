@@ -1,0 +1,11 @@
+Algorithm,Type,Use_Case,Accuracy,Training_Time
+Linear Regression,Supervised,Regression,0.85,Fast
+Decision Tree,Supervised,Classification,0.82,Medium
+Random Forest,Supervised,Both,0.89,Medium
+SVM,Supervised,Classification,0.87,Slow
+K-Means,Unsupervised,Clustering,N/A,Fast
+Neural Network,Supervised,Both,0.91,Slow
+Naive Bayes,Supervised,Classification,0.78,Fast
+Logistic Regression,Supervised,Classification,0.83,Fast
+PCA,Unsupervised,Dimensionality Reduction,N/A,Fast
+DBSCAN,Unsupervised,Clustering,N/A,Medium
